@@ -1,5 +1,3 @@
 ## test_sidebar
 
-- [ ] test01
-- [ ] test02
-- [ ] test03
+[Issues #1](https://github.com/nonerika/git-tutorial.git)
